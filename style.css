@@ -1,0 +1,47 @@
+body {
+    font-family: sans-serif;
+    text-align: center;
+    background-color: lightgray;
+    margin: 0;
+    padding: 20px;
+}
+
+.header {
+    margin-bottom: 20px;
+}
+
+button {
+    padding: 10px 25px;
+    font-size: 16px;
+    background-color: royalblue;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: navy;
+}
+
+#game-area {
+    width: 400px;
+    height: 400px;
+    background-color: white;
+    border: 2px solid black;
+    margin: 0 auto;
+    position: relative;
+    overflow: hidden;
+}
+
+#target {
+    width: 45px;
+    height: 45px;
+    background-color: crimson;
+    position: absolute;
+    top: 180px;
+    left: 180px;
+    border-radius: 50%; /* Gör rutan till en rund prick */
+    cursor: pointer;
+    display: none;
+}
