@@ -70,4 +70,3 @@ function endGame() {
     startBtn.disabled = false;
     alert('Bra jobbat! Du fick ' + score + ' poäng.');
 }
-}
